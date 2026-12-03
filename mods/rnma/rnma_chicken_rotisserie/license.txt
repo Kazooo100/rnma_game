@@ -1,0 +1,15 @@
+Model Information:
+* title:	Fast food pack
+* source:	https://sketchfab.com/3d-models/fast-food-pack-9f06630a3b1d4fa182c5c12de0d47bb8
+* author:	Gotche (https://sketchfab.com/Gotche)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Fast food pack" (https://sketchfab.com/3d-models/fast-food-pack-9f06630a3b1d4fa182c5c12de0d47bb8) by Gotche (https://sketchfab.com/Gotche) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+
+
+Rotisserie model and code by google ai

@@ -1,0 +1,1 @@
+function rnma_inventory.show_settings(player) minetest.show_formspec(player:get_player_name(),'rnma_inventory:settings','formspec_version[6]size[8,6]label[0.5,0.5;Settings Placeholder]') end

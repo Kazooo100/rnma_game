@@ -1,0 +1,5 @@
+fix sand mushrooms
+fix sand
+
+set spawn /teleport -70 -58 -215
+last_mod = rnma_map
