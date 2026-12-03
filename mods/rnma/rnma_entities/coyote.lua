@@ -9,10 +9,10 @@ local S, NS = dofile(MP.."/intllib.lua")
 
 mobs:register_mob("rnma_entities:coyote", {
 	--nametag = "coyote",
-	type = "npc",
+	type = "animal",
 	passive = true,
 	attack_type = "dogfight",
-	attacks_monsters = true, ---
+	attacks_monsters = false, ---
 	attack_npcs = false, ---
 	owner_loyal = true,----
 	group_attack = true,
@@ -22,14 +22,14 @@ mobs:register_mob("rnma_entities:coyote", {
 	hp_min = 45,
 	hp_max = 45,
 	armor = 80,
-	collisionbox = {-0.3, -0.3, -0.3, 0.3, 0.1, 0.3},
+    collisionbox = {-0.4, -0.01, -0.4, 0.4, 0.7, 0.4},
 	visual = "mesh",
-	visual_size = {x = 0.5, y = 0.5},
+	--visual_size = {x = 0.5, y = 0.5},
 	mesh = "mobs_coyote.glb",
-	rotate = 180,
+	--rotate = 180,
 	textures = {
 		{"rnma_coyote.png"},
-
+        {"rnma_coyote2.png"},
 	},
 	makes_footstep_sound = false,
 	sounds = {
@@ -39,7 +39,7 @@ mobs:register_mob("rnma_entities:coyote", {
 	walk_velocity = 3,
 	walk_chance = 15,
 	run_velocity = 5,
-	stand1_chance = 50,
+	stand_chance = 50,
 	runaway = true,
 	jump = true,
 	jump_height = 2,
@@ -51,7 +51,6 @@ mobs:register_mob("rnma_entities:coyote", {
 	water_damage = 0,
 	lava_damage = 5,
 	fear_height = 3,
-	stand1_chance = 50,
 	animation = {
 		speed_normal = 20,
 		speed_run = 30,
@@ -69,10 +68,10 @@ mobs:register_mob("rnma_entities:coyote", {
 		sleep_end = 120,
         stand2_start = 101,
 		stand2_end = 120,
-        stand3_start = 81,
-		stand3_end = 100,
-		fly_start = 85,
-		fly_end = 100,
+      --  stand3_start = 81,
+	--	stand3_end = 100,
+		fly_start = 101,
+		fly_end = 120,
 	},
 	follow = {
 		"mobs_animal:rat", "group:food_fish_raw", "mobs:glass_milk",

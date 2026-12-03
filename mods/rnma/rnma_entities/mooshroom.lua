@@ -23,6 +23,8 @@ mobs:register_mob("rnma_entities:mooshroom", {
 	textures = {
 		{"animalia_mooshroom_red.png"},
 		{"animalia_mooshroom_red.png^animalia_cow_udder.png"},
+		{"animalia_mooshroom_brown.png"},
+		{"animalia_mooshroom_brown.png^animalia_cow_udder.png"},
 	},
 
 	makes_footstep_sound = true,

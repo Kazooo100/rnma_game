@@ -114,9 +114,9 @@ mobs:register_mob("rnma_entities:horse", {
 		{"group:dry_grass", "air", 0},
 	},
 
-	drops = {
+	--[[drops = {
 		{name = "mobs:leather", min = 1, max = 4, chance = 2},
-	},
+	},]]
 
 	runaway = true,
 

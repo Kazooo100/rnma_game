@@ -35,7 +35,7 @@ rnma_shops.register_shop("rescue", {
     node_name = MODNAME .. ":npc_rescue",
     node_description = "Npc Rescue Shop",
     wield_image = "rnma_npc_rescue_inv.png",
-    nametag = "Trader",
+    nametag = "Rescue Shop",
     entity_texture = "npc_1.png",
     title = "Rescue Shop",
     greeting = "Hi. I run a local sanctuary and can take any rescues you dont have room for to it! I will need the carriers though but will give you vouchers so you can get more!",
