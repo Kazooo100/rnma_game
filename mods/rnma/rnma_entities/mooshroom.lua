@@ -16,8 +16,8 @@ mobs:register_mob("rnma_entities:mooshroom", {
 	passive = true,
 
 	visual = "mesh",
-	mesh = "animalia_cow.b3d",
-    --mesh = "animalia_cow.gltf",
+	--mesh = "animalia_cow.b3d",
+    mesh = "rnma_mooshroom.gltf",
 	visual_size = {x = 10, y = 10},
 
 	textures = {
