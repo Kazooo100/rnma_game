@@ -28,6 +28,31 @@ local function drop_item(pos, item)
 	end
 end
 
+local horse_textures = {
+		"animalia_horse_1.png",
+		"animalia_horse_2.png",
+		"animalia_horse_3.png",
+		"animalia_horse_4.png",
+		"animalia_horse_5.png",
+		"animalia_horse_6.png",
+		"animalia_horse_7.png",
+	}
+
+local horse_markings = {
+	"animalia_horse_pattern_1.png",
+	--"animalia_horse_pattern_2.png",
+	"animalia_horse_pattern_3.png",
+	"animalia_horse_pattern_4.png",
+	}
+
+local horse_skins = {}
+
+for _, base_text in ipairs(horse_textures) do
+    for _, marking_text in ipairs(horse_markings) do
+		table.insert(horse_skins, {base_text.."^".. marking_text})
+	end
+end
+
 -- Horse
 
 mobs:register_mob("rnma_entities:horse", {
@@ -38,13 +63,15 @@ mobs:register_mob("rnma_entities:horse", {
 	visual = "mesh",
 	mesh = "animalia_horse.b3d",
 	visual_size = {x = 10, y = 10},
-	textures = {
+	textures = horse_skins,
+	
+	--[[{
 		{"animalia_horse_1.png"},
 		{"animalia_horse_2.png"},
 		{"animalia_horse_3.png"},
 		{"animalia_horse_4.png"},
 		{"animalia_horse_5.png"},
-	},
+	},]]
 
 	makes_footstep_sound = true,
 
