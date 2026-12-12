@@ -34,7 +34,7 @@ local horse_textures = {
 		"animalia_horse_3.png",
 		"animalia_horse_4.png",
 		"animalia_horse_5.png",
-		"animalia_horse_6.png",
+		--"animalia_horse_6.png",
 		"animalia_horse_7.png",
 	}
 
@@ -61,7 +61,7 @@ mobs:register_mob("rnma_entities:horse", {
 	passive = true,
 	pushable = true,
 	visual = "mesh",
-	mesh = "animalia_horse.b3d",
+	mesh = "animalia_horse.gltf",
 	visual_size = {x = 10, y = 10},
 	textures = horse_skins,
 	

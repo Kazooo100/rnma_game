@@ -126,10 +126,10 @@ minetest.register_on_player_receive_fields(function(player, formname, fields)
     if fields.settings then return rnma_inventory.show_settings(player) end
     if fields.hanger and mcl_skins and mcl_skins.show_formspec then return mcl_skins.show_formspec(player) end
     if fields.help_topics then
-        local e = minetest.explode_textlist_event(fields.help_topics)
-        if e.type == 'CHG' then return rnma_inventory.show_help(player, e.index) end
+        return rnma_inventory.handle_help_event(player, fields.help_topics)
     end
 end)
+
 
 core.register_on_mods_loaded(function()
     local empty_caps = {
